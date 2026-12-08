@@ -54,4 +54,6 @@ Timetables: DELFI e.V. via [GTFS.de](https://gtfs.de/) (CC BY 4.0). Live data: G
 
 ---
 
+**Aditya Ghatage · Ayesha Siddikha · Kush Vankawala**
+
 © 2026 Aditya Ghatage. All rights reserved. [Legal notice](https://bahnatlas.org/impressum) · [Privacy](https://bahnatlas.org/datenschutz)
